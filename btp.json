@@ -1,6 +1,6 @@
 {
- "aggiornato": "2026-10-30",
- "fonte": "Borsa Italiana MOT, prezzo di riferimento al 30/10/2026 (ultima seduta prima dell'aggiornamento)",
+ "aggiornato": "2026-11-09",
+ "fonte": "Prezzi Ultimo del 06/11/2026 da soldionline.it (Borsa Italiana MOT non mostrava prezzi alla rilevazione del 09/11); titoli non presenti su soldionline: prezzi di riferimento MOT al 30/10/2026",
  "titoli": [
   {
    "isin": "IT0005210650",
@@ -42,7 +42,7 @@
    "nome": "BTP 2,2% 1 giu 2027",
    "cedola": 2.2,
    "scadenza": "2027-06-01",
-   "prezzo": 99.542
+   "prezzo": 99.585
   },
   {
    "isin": "IT0005547408",
@@ -61,7 +61,7 @@
      4.0
     ]
    ],
-   "prezzo": 100.409,
+   "prezzo": 100.465,
    "valore": true,
    "premio": "0,5% solo per chi lo ha sottoscritto in collocamento"
   },
@@ -105,14 +105,14 @@
    "nome": "BTP 6,5% 1 nov 2027",
    "cedola": 6.5,
    "scadenza": "2027-11-01",
-   "prezzo": 103.19
+   "prezzo": 103.17
   },
   {
    "isin": "IT0005500068",
    "nome": "BTP 2,65% 1 dic 2027",
    "cedola": 2.65,
    "scadenza": "2027-12-01",
-   "prezzo": 99.41
+   "prezzo": 99.5
   },
   {
    "isin": "IT0005323032",
@@ -140,7 +140,7 @@
    "nome": "BTP 3,4% 1 apr 2028",
    "cedola": 3.4,
    "scadenza": "2028-04-01",
-   "prezzo": 100.07
+   "prezzo": 100.26
   },
   {
    "isin": "IT0005641029",
@@ -161,14 +161,14 @@
    "nome": "BTP 3,8% 1 ago 2028",
    "cedola": 3.8,
    "scadenza": "2028-08-01",
-   "prezzo": 100.66
+   "prezzo": 100.85
   },
   {
    "isin": "IT0004889033",
    "nome": "BTP 4,75% 1 set 2028",
    "cedola": 4.75,
    "scadenza": "2028-09-01",
-   "prezzo": 102.33
+   "prezzo": 102.5
   },
   {
    "isin": "IT0005565400",
@@ -187,7 +187,7 @@
      4.5
     ]
    ],
-   "prezzo": 101.63,
+   "prezzo": 101.79,
    "valore": true,
    "premio": "0,8% solo per chi lo ha sottoscritto in collocamento"
   },
@@ -204,7 +204,7 @@
    "nome": "BTP 2,8% 1 dic 2028",
    "cedola": 2.8,
    "scadenza": "2028-12-01",
-   "prezzo": 98.78
+   "prezzo": 99.05
   },
   {
    "isin": "IT0005660052",
@@ -239,7 +239,7 @@
    "nome": "BTP 2,8% 15 giu 2029",
    "cedola": 2.8,
    "scadenza": "2029-06-15",
-   "prezzo": 98.06
+   "prezzo": 98.44
   },
   {
    "isin": "IT0005584849",
@@ -253,7 +253,7 @@
    "nome": "BTP 3% 1 ago 2029",
    "cedola": 3.0,
    "scadenza": "2029-08-01",
-   "prezzo": 98.55
+   "prezzo": 98.94
   },
   {
    "isin": "IT0005716839",
@@ -274,21 +274,21 @@
    "nome": "BTP 5,25% 1 nov 2029",
    "cedola": 5.25,
    "scadenza": "2029-11-01",
-   "prezzo": 104.56
+   "prezzo": 105.0
   },
   {
    "isin": "IT0005519787",
    "nome": "BTP 3,85% 15 dic 2029",
    "cedola": 3.85,
    "scadenza": "2029-12-15",
-   "prezzo": 100.5
+   "prezzo": 100.93
   },
   {
    "isin": "IT0005024234",
    "nome": "BTP 3,5% 1 mar 2030",
    "cedola": 3.5,
    "scadenza": "2030-03-01",
-   "prezzo": 99.51
+   "prezzo": 99.99
   },
   {
    "isin": "IT0005583486",
@@ -307,7 +307,7 @@
      4.0
     ]
    ],
-   "prezzo": 100.05,
+   "prezzo": 100.21,
    "valore": true,
    "premio": "0,7% solo per chi lo ha sottoscritto in collocamento"
   },
@@ -335,7 +335,7 @@
      3.9
     ]
    ],
-   "prezzo": 99.69,
+   "prezzo": 100.08,
    "valore": true,
    "premio": "solo per chi lo ha sottoscritto in collocamento"
   },
@@ -344,7 +344,7 @@
    "nome": "BTP 3,7% 15 giu 2030",
    "cedola": 3.7,
    "scadenza": "2030-06-15",
-   "prezzo": 99.78
+   "prezzo": 100.37
   },
   {
    "isin": "IT0005637399",
@@ -407,7 +407,7 @@
    "nome": "BTP 6% 1 mag 2031",
    "cedola": 6.0,
    "scadenza": "2031-05-01",
-   "prezzo": 108.86
+   "prezzo": 109.53
   },
   {
    "isin": "IT0005707614",
@@ -451,7 +451,7 @@
      4.75
     ]
    ],
-   "prezzo": 101.04,
+   "prezzo": 101.56,
    "valore": true,
    "premio": "nessun premio fedeltà in questa emissione"
   },
@@ -462,7 +462,7 @@
    "unica": 22.7,
    "scadenza": "2031-10-27",
    "godimento": "2026-10-27",
-   "prezzo": 100.72,
+   "prezzo": 101.74,
    "valore": true,
    "premio": "nessun premio fedeltà",
    "nota": "Nessuna cedola periodica: 22,70% pagato a scadenza con il capitale."
@@ -472,7 +472,7 @@
    "nome": "BTP Green 4% 30 ott 2031",
    "cedola": 4.0,
    "scadenza": "2031-10-30",
-   "prezzo": 100.6,
+   "prezzo": 101.31,
    "green": true
   },
   {
@@ -525,7 +525,7 @@
      3.8
     ]
    ],
-   "prezzo": 95.87,
+   "prezzo": 96.55,
    "valore": true,
    "premio": "solo per chi lo ha sottoscritto in collocamento"
   },
@@ -564,7 +564,7 @@
      4.0
     ]
    ],
-   "prezzo": 94.61,
+   "prezzo": 95.59,
    "valore": true,
    "premio": "solo per chi lo ha sottoscritto in collocamento"
   },
@@ -580,14 +580,14 @@
    "nome": "BTP 2,5% 1 dic 2032",
    "cedola": 2.5,
    "scadenza": "2032-12-01",
-   "prezzo": 91.86
+   "prezzo": 92.78
   },
   {
    "isin": "IT0003256820",
    "nome": "BTP 5,75% 1 feb 2033",
    "cedola": 5.75,
    "scadenza": "2033-02-01",
-   "prezzo": 109.07
+   "prezzo": 110.14
   },
   {
    "isin": "IT0005689994",
@@ -601,7 +601,7 @@
    "nome": "BTP 4,4% 1 mag 2033",
    "cedola": 4.4,
    "scadenza": "2033-05-01",
-   "prezzo": 101.67
+   "prezzo": 102.68
   },
   {
    "isin": "IT0005704868",
@@ -615,7 +615,7 @@
    "nome": "BTP 2,45% 1 set 2033",
    "cedola": 2.45,
    "scadenza": "2033-09-01",
-   "prezzo": 90.17
+   "prezzo": 91.21
   },
   {
    "isin": "IT0005722845",
@@ -629,14 +629,14 @@
    "nome": "BTP 4,35% 1 nov 2033",
    "cedola": 4.35,
    "scadenza": "2033-11-01",
-   "prezzo": 101.12
+   "prezzo": 102.2
   },
   {
    "isin": "IT0005560948",
    "nome": "BTP 4,2% 1 mar 2034",
    "cedola": 4.2,
    "scadenza": "2034-03-01",
-   "prezzo": 99.92
+   "prezzo": 100.98
   },
   {
    "isin": "IT0005584856",
@@ -650,7 +650,7 @@
    "nome": "BTP 5% 1 ago 2034",
    "cedola": 5.0,
    "scadenza": "2034-08-01",
-   "prezzo": 104.99
+   "prezzo": 106.14
   },
   {
    "isin": "IT0005607970",
@@ -664,14 +664,14 @@
    "nome": "BTP 3,35% 1 mar 2035",
    "cedola": 3.35,
    "scadenza": "2035-03-01",
-   "prezzo": 93.5
+   "prezzo": 94.7
   },
   {
    "isin": "IT0005508590",
    "nome": "BTP Green 4% 30 apr 2035",
    "cedola": 4.0,
    "scadenza": "2035-04-30",
-   "prezzo": 97.93,
+   "prezzo": 99.12,
    "green": true
   },
   {
@@ -714,7 +714,7 @@
    "nome": "BTP 2,25% 1 set 2036",
    "cedola": 2.25,
    "scadenza": "2036-09-01",
-   "prezzo": 82.95
+   "prezzo": 84.17
   },
   {
    "isin": "IT0005729931",
@@ -728,7 +728,7 @@
    "nome": "BTP 4% 1 feb 2037",
    "cedola": 4.0,
    "scadenza": "2037-02-01",
-   "prezzo": 96.68
+   "prezzo": 97.97
   },
   {
    "isin": "IT0005433195",
@@ -750,14 +750,14 @@
    "nome": "BTP 3,25% 1 mar 2038",
    "cedola": 3.25,
    "scadenza": "2038-03-01",
-   "prezzo": 88.69
+   "prezzo": 90.01
   },
   {
    "isin": "IT0005321325",
    "nome": "BTP 2,95% 1 set 2038",
    "cedola": 2.95,
    "scadenza": "2038-09-01",
-   "prezzo": 85.49
+   "prezzo": 86.78
   },
   {
    "isin": "IT0005733099",
@@ -773,7 +773,7 @@
    "nome": "BTP 5% 1 ago 2039",
    "cedola": 5.0,
    "scadenza": "2039-08-01",
-   "prezzo": 103.97
+   "prezzo": 105.44
   },
   {
    "isin": "IT0005582421",
@@ -787,14 +787,14 @@
    "nome": "BTP 3,1% 1 mar 2040",
    "cedola": 3.1,
    "scadenza": "2040-03-01",
-   "prezzo": 84.93
+   "prezzo": 86.36
   },
   {
    "isin": "IT0004532559",
    "nome": "BTP 5% 1 set 2040",
    "cedola": 5.0,
    "scadenza": "2040-09-01",
-   "prezzo": 103.63
+   "prezzo": 105.25
   },
   {
    "isin": "IT0005635583",
@@ -822,21 +822,21 @@
    "nome": "BTP 4,45% 1 set 2043",
    "cedola": 4.45,
    "scadenza": "2043-09-01",
-   "prezzo": 96.19
+   "prezzo": 97.77
   },
   {
    "isin": "IT0004923998",
    "nome": "BTP 4,75% 1 set 2044",
    "cedola": 4.75,
    "scadenza": "2044-09-01",
-   "prezzo": 99.64
+   "prezzo": 101.35
   },
   {
    "isin": "IT0005438004",
    "nome": "BTP Green 1,5% 30 apr 2045",
    "cedola": 1.5,
    "scadenza": "2045-04-30",
-   "prezzo": 60.03,
+   "prezzo": 61.17,
    "green": true
   },
   {
@@ -852,35 +852,35 @@
    "nome": "BTP 3,25% 1 set 2046",
    "cedola": 3.25,
    "scadenza": "2046-09-01",
-   "prezzo": 79.89
+   "prezzo": 81.3
   },
   {
    "isin": "IT0005162828",
    "nome": "BTP 2,7% 1 mar 2047",
    "cedola": 2.7,
    "scadenza": "2047-03-01",
-   "prezzo": 72.51
+   "prezzo": 73.84
   },
   {
    "isin": "IT0005273013",
    "nome": "BTP 3,45% 1 mar 2048",
    "cedola": 3.45,
    "scadenza": "2048-03-01",
-   "prezzo": 81.53
+   "prezzo": 83.0
   },
   {
    "isin": "IT0005363111",
    "nome": "BTP 3,85% 1 set 2049",
    "cedola": 3.85,
    "scadenza": "2049-09-01",
-   "prezzo": 85.95
+   "prezzo": 87.58
   },
   {
    "isin": "IT0005398406",
    "nome": "BTP 2,45% 1 set 2050",
    "cedola": 2.45,
    "scadenza": "2050-09-01",
-   "prezzo": 65.96
+   "prezzo": 67.21
   },
   {
    "isin": "IT0005425233",
@@ -894,14 +894,14 @@
    "nome": "BTP 2,15% 1 set 2052",
    "cedola": 2.15,
    "scadenza": "2052-09-01",
-   "prezzo": 60.11
+   "prezzo": 61.33
   },
   {
    "isin": "IT0005534141",
    "nome": "BTP 4,5% 1 ott 2053",
    "cedola": 4.5,
    "scadenza": "2053-10-01",
-   "prezzo": 93.33
+   "prezzo": 95.1
   },
   {
    "isin": "IT0005611741",
@@ -922,7 +922,7 @@
    "nome": "BTP 2,8% 1 mar 2067",
    "cedola": 2.8,
    "scadenza": "2067-03-01",
-   "prezzo": 64.87
+   "prezzo": 66.4
   },
   {
    "isin": "IT0005441883",
