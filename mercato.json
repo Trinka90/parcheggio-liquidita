@@ -1,16 +1,16 @@
 {
  "versione": 1,
- "aggiornato": "2026-12-07",
+ "aggiornato": "2026-12-14",
  "macro": {
   "bceDepositi": 2.5,
-  "bceNota": "Tasso sui depositi BCE: invariato al 2,50% nella riunione del 29/10/2026. Prossima riunione il 17/12/2026 (con le nuove proiezioni fino al 2029): con l'inflazione dell'area euro quasi al doppio dell'obiettivo gli swap prezzano quasi per intero un rialzo di 25 pb (al 2,75%), e Vujcic e Nagel lo hanno definito molto probabile; altri rialzi possibili nel 2027. Lagarde lascerà l'incarico il 7/2/2027.",
+  "bceNota": "Tasso sui depositi BCE: 2,50%, invariato nella riunione del 29/10/2026. Prossima riunione giovedì 17/12/2026 (con le nuove proiezioni fino al 2029): con l'inflazione dell'area euro quasi al doppio dell'obiettivo il mercato prezza con ampio consenso un nuovo rialzo di 25 pb (al 2,75%), il terzo del ciclo; altri rialzi possibili nel 2027. Lagarde lascerà l'incarico il 7/2/2027.",
   "inflazione": 5.5,
-  "inflazioneNota": "Inflazione Italia (Istat, stima preliminare del 30/11/2026), novembre 2026: +5,5% su base annua, stabile rispetto a ottobre (dato definitivo +5,5%), ai massimi da settembre 2023. Energetici +32,4%, carrello della spesa +2,6%, inflazione di fondo +1,8%. Il dato definitivo di novembre esce a metà dicembre.",
-  "estr": 2.45,
-  "estrNota": "€STR pubblicato dalla BCE: 2,445% al 03/12/2026",
-  "btp10": 4.24,
-  "bund10": 3.22,
-  "spread": 100
+  "inflazioneNota": "Inflazione Italia (Istat, stima preliminare del 30/11/2026), novembre 2026: +5,5% su base annua, stabile rispetto a ottobre (dato definitivo +5,5%), ai massimi da settembre 2023. Energetici +32,4%, carrello della spesa +2,6%, inflazione di fondo +1,8%. Il dato definitivo di novembre esce a metà dicembre (non ancora pubblicato al 14/12/2026).",
+  "estr": 2.44,
+  "estrNota": "€STR pubblicato dalla BCE: 2,443% al 10/12/2026",
+  "btp10": 4.13,
+  "bund10": 3.12,
+  "spread": 101
  },
  "curve": [
   {
@@ -26,7 +26,7 @@
    "punti": [
     [
      0.25,
-     2.85,
+     2.87,
      1
     ],
     [
@@ -36,51 +36,51 @@
     ],
     [
      1,
-     3.21,
+     3.19,
      1
     ],
     [
      2,
-     3.4,
+     3.31,
      1
     ],
     [
      3,
-     3.5,
+     3.4,
      1
     ],
     [
      5,
-     3.79,
+     3.67,
      1
     ],
     [
      7,
-     3.9,
+     3.8,
      1
     ],
     [
      10,
-     4.24,
+     4.15,
      1
     ],
     [
      15,
-     4.55,
+     4.49,
      1
     ],
     [
      20,
-     4.69,
+     4.65,
      1
     ],
     [
      30,
-     4.86,
+     4.84,
      1
     ]
    ],
-   "stima": "BOT 6 mesi dall'asta del 26/11/2026 (3,005%), BOT 12 mesi dall'asta dell'11/11/2026 (3,207%; prossima asta il 10/12/2026); BOT 3 mesi e BTP 2-30 anni da tradingeconomics al 04/12/2026. S&P BBB+ outlook positivo (13/11/2026), Fitch BBB+ stabile, Moody's Baa2, DBRS A (low) trend stabile (19/10/2026). Spread BTP-Bund circa 100 pb in chiusura il 04/12/2026 (4,24% contro 3,22%)",
+   "stima": "BOT 12 mesi dall'asta del 10/12/2026 (3,192%), BOT 6 mesi dall'asta del 26/11/2026 (3,005%); BOT 3 mesi e BTP 2-30 anni da tradingeconomics all'11/12/2026. S&P BBB+ outlook positivo (13/11/2026), Fitch BBB+ stabile, Moody's Baa2, DBRS A (low) trend stabile (19/10/2026). Spread BTP-Bund 101 pb in chiusura l'11/12/2026 (BTP 10 anni 4,13%, Bund 3,12%)",
    "note": "Tassazione 12,5%. Esclusi dall'ISEE fino a 50.000 € (insieme ai buoni postali). Esenti da imposta di successione."
   },
   {
@@ -96,36 +96,36 @@
    "punti": [
     [
      1,
-     3.02,
+     2.99,
      1
     ],
     [
      2,
-     3.08,
+     3.02,
      1
     ],
     [
      5,
-     3.06,
+     2.96,
      1
     ],
     [
      10,
-     3.22,
+     3.12,
      1
     ],
     [
      20,
-     3.55,
+     3.52,
      0
     ],
     [
      30,
-     3.62,
+     3.58,
      1
     ]
    ],
-   "stima": "1 (52 settimane), 2, 5, 10 e 30 anni da tradingeconomics al 04/12/2026; 20 anni stimato tra 15 (3,48%) e 30 anni",
+   "stima": "1 (52 settimane), 2, 5, 10 e 30 anni da tradingeconomics all'11/12/2026; 20 anni stimato tra 15 (3,40%) e 30 anni",
    "note": "L'emittente più solido dell'area euro. Tassazione 12,5% (white list)."
   },
   {
@@ -141,36 +141,36 @@
    "punti": [
     [
      1,
-     3.27,
+     3.24,
      1
     ],
     [
      2,
-     3.46,
+     3.39,
      1
     ],
     [
      5,
-     3.92,
+     3.81,
      1
     ],
     [
      10,
-     4.53,
+     4.42,
      1
     ],
     [
      20,
-     4.99,
+     4.95,
      1
     ],
     [
      30,
-     5.13,
+     5.12,
      1
     ]
    ],
-   "stima": "1 (52 settimane), 2, 5, 10, 20 e 30 anni da tradingeconomics al 04/12/2026",
+   "stima": "1 (52 settimane) e 10 anni da tradingeconomics al 13/12/2026; 2, 5, 20 e 30 anni all'11/12/2026",
    "note": "Rende più dell'Italia sul lungo per tensioni sui conti pubblici. Moody's ha confermato Aa3 con outlook negativo il 23/10/2026 (S&P e Fitch A+). Tassazione 12,5%."
   },
   {
@@ -191,31 +191,31 @@
     ],
     [
      2,
-     3.14,
+     3.09,
      1
     ],
     [
      5,
-     3.31,
+     3.23,
      1
     ],
     [
      10,
-     3.77,
+     3.68,
      1
     ],
     [
      20,
-     4.17,
+     4.13,
      0
     ],
     [
      30,
-     4.33,
+     4.3,
      1
     ]
    ],
-   "stima": "1 (52 settimane), 2, 5, 10 e 30 anni da tradingeconomics al 04/12/2026; 20 anni stimato tra 15 (4,05%) e 30 anni",
+   "stima": "1 (52 settimane, 10/12), 2, 5, 10 e 30 anni da tradingeconomics all'11/12/2026; 20 anni stimato tra 15 (3,98%) e 30 anni",
    "note": "Tassazione 12,5%. Meno titoli disponibili sul MOT rispetto ai BTP."
   },
   {
@@ -236,21 +236,21 @@
     ],
     [
      2,
-     3.05,
+     3.0,
      1
     ],
     [
      5,
-     3.25,
+     3.16,
      1
     ],
     [
      10,
-     3.65,
+     3.56,
      1
     ]
    ],
-   "stima": "1 (52 settimane), 2, 5 e 10 anni da tradingeconomics al 04/12/2026 (20 anni 4,11%, 30 anni 4,15%)",
+   "stima": "1 (52 settimane), 2, 5 e 10 anni da tradingeconomics all'11/12/2026 (20 anni 4,05%, 30 anni 4,11%)",
    "note": "Tassazione 12,5%. Liquidità sul MOT più bassa: controlla denaro/lettera."
   },
   {
@@ -266,31 +266,31 @@
    "punti": [
     [
      1,
-     2.98,
+     3.02,
      0
     ],
     [
      2,
-     3.25,
+     3.17,
      0
     ],
     [
      5,
-     3.57,
+     3.49,
      0
     ],
     [
      10,
-     4.1,
+     3.99,
      1
     ],
     [
      20,
-     4.31,
+     4.24,
      1
     ]
    ],
-   "stima": "10 e 20 anni da tradingeconomics al 04/12/2026; 1 anno stimato dal 6 mesi (2,92%), 2 e 5 anni stimati (valori precedenti abbassati di circa 3-5 pb come il decennale)",
+   "stima": "10 e 20 anni da tradingeconomics all'11/12/2026; 1 anno stimato dal 6 mesi (2,96%), 2 e 5 anni stimati (valori precedenti abbassati di circa 8 pb come la media di decennale e ventennale)",
    "note": "Tassazione 12,5%. Debito alto ma in calo, rating tornato investment grade."
   },
   {
@@ -320,7 +320,7 @@
      1
     ]
    ],
-   "stima": "10 anni da spread di circa 65 pb sul Bund; altre scadenze stimate; tradingeconomics riporta solo il decennale in valuta locale (6,38% al 30/10), non usabile per gli eurobond: valori lasciati come stima (non riverificato al 07/12/2026: valori precedenti mantenuti come stima)",
+   "stima": "10 anni da spread di circa 65 pb sul Bund; altre scadenze stimate; tradingeconomics riporta solo il decennale in valuta locale (6,38% al 30/10), non usabile per gli eurobond: valori lasciati come stima (non riverificato al 14/12/2026: valori precedenti mantenuti come stima)",
    "note": "Emissioni in euro, quindi niente rischio cambio. Tassazione 12,5%. Pochi titoli e scambi rari."
   },
   {
@@ -360,7 +360,7 @@
      0
     ]
    ],
-   "stima": "10-11 anni circa 6,3-6,45%; altre scadenze stimate; tradingeconomics riporta solo il decennale in valuta locale (7,20% al 30/10), non usabile per gli eurobond: valori lasciati come stima (non riverificato al 07/12/2026: valori precedenti mantenuti come stima)",
+   "stima": "10-11 anni circa 6,3-6,45%; altre scadenze stimate; tradingeconomics riporta solo il decennale in valuta locale (7,20% al 30/10), non usabile per gli eurobond: valori lasciati come stima (non riverificato al 14/12/2026: valori precedenti mantenuti come stima)",
    "note": "Rating all'ultimo gradino investment grade con outlook negativo e deficit intorno al 6,5% del PIL. Un declassamento farebbe scendere i prezzi. Tassazione 12,5%."
   }
  ],
@@ -374,7 +374,7 @@
    "rating": "BBB+",
    "ratingNum": 2,
    "durataMesi": 60,
-   "tasso": 3.74,
+   "tasso": 3.72,
    "aliquota": 12.5,
    "bollo": "titoli",
    "uscita": "mercato",
@@ -383,8 +383,8 @@
    "spreadDenaroLettera": 0.1,
    "commissione": 0,
    "garanzia": "Stato italiano",
-   "dettaglio": "ISIN IT0005735201. Cedole trimestrali crescenti: 3,75% anni 1-2, 4,20% anni 3-4, 4,75% anno 5. Nessun premio fedeltà. Collocamento chiuso il 23/10 con 16,6 miliardi raccolti; nessuna nuova emissione BTP Valore annunciata. Ora si compra sul MOT: prezzo 101,94 al 04/12/2026, rendimento lordo a scadenza 3,74% (alla pari era il 4,17%). Per il calcolo dettagliato usa la scheda Analisi BTP.",
-   "fonte": "soldionline.it (prezzi MOT), 04/12/2026"
+   "dettaglio": "ISIN IT0005735201. Cedole trimestrali crescenti: 3,75% anni 1-2, 4,20% anni 3-4, 4,75% anno 5. Nessun premio fedeltà. Collocamento chiuso il 23/10 con 16,6 miliardi raccolti; nessuna nuova emissione BTP Valore annunciata al 14/12/2026. Ora si compra sul MOT: prezzo 101,99 all'11/12/2026, rendimento lordo a scadenza 3,72% (alla pari era il 4,17%). Per il calcolo dettagliato usa la scheda Analisi BTP.",
+   "fonte": "soldionline.it (prezzi MOT), 11/12/2026"
   },
   {
    "id": "bfp-premium4",
@@ -409,7 +409,7 @@
    "scadenzaOfferta": "2026-12-29",
    "garanzia": "Stato italiano (tramite CDP)",
    "dettaglio": "Serie TF004A261117: 4,00% lordo annuo (3,52% netto) se tieni il buono 4 anni. Solo con nuova liquidità versata su Libretto o conto BancoPosta dal 13/11/2026, e non oltre l'importo portato. Sottoscrivibile dal 17/11 al 29/12/2026 salvo chiusura anticipata. Rimborso anticipato: niente interessi.",
-   "fonte": "quifinanza.it 16/11/2026; rankia.it 28/11/2026"
+   "fonte": "quifinanza.it 16/11/2026; rankia.it 28/11/2026; ancora in collocamento al 14/12/2026"
   },
   {
    "id": "bfp-4plus",
@@ -432,7 +432,7 @@
    "minimo": 50,
    "garanzia": "Stato italiano (tramite CDP)",
    "dettaglio": "Serie TF504A260922, in vigore dal 22/09/2026. Gli interessi maturano solo se arrivi ai 4 anni: prima riavrai solo il capitale.",
-   "fonte": "sfadvisor.it (aggiornato 29/10/2026) e rankia.it (28/11/2026); nessuna nuova serie ordinaria al 07/12/2026"
+   "fonte": "sfadvisor.it (aggiornato 29/10/2026) e rankia.it (28/11/2026); nessuna nuova serie ordinaria al 14/12/2026"
   },
   {
    "id": "bfp-3x4",
@@ -467,7 +467,7 @@
    "minimo": 50,
    "garanzia": "Stato italiano (tramite CDP)",
    "dettaglio": "12 anni, interessi riconosciuti ogni 3 anni: 1,00% al 3° anno, 1,50% al 6°, 2,00% al 9°, 2,50% al 12° più premio dell'8% a scadenza (2,99% annuo complessivo).",
-   "fonte": "sfadvisor.it (aggiornato 29/10/2026) e rankia.it (28/11/2026); nessuna nuova serie ordinaria al 07/12/2026"
+   "fonte": "sfadvisor.it (aggiornato 29/10/2026) e rankia.it (28/11/2026); nessuna nuova serie ordinaria al 14/12/2026"
   },
   {
    "id": "bfp-ordinario",
@@ -566,7 +566,7 @@
    "minimo": 50,
    "garanzia": "Stato italiano (tramite CDP)",
    "dettaglio": "Rimborsabile ogni anno con il tasso maturato fino a quel momento. Rende poco: ha senso solo per chi vuole la massima flessibilità con lo Stato come garante.",
-   "fonte": "sfadvisor.it (aggiornato 29/10/2026) e rankia.it (28/11/2026); nessuna nuova serie ordinaria al 07/12/2026"
+   "fonte": "sfadvisor.it (aggiornato 29/10/2026) e rankia.it (28/11/2026); nessuna nuova serie ordinaria al 14/12/2026"
   },
   {
    "id": "bfp-inflazione",
@@ -614,7 +614,7 @@
    "minimo": 1000,
    "garanzia": "Libretto garantito dallo Stato (CDP)",
    "dettaglio": "Aperto a tutti i titolari maggiorenni del Libretto Smart, 360 giorni. Tassazione al 26%. Svincolo anticipato al tasso base. Sulle somme accantonate si paga anche il bollo proporzionale dello 0,20% annuo.",
-   "fonte": "quifinanza.it e sfadvisor.it (2,25% dal 22/09/2026), verificato il 07/12/2026"
+   "fonte": "quifinanza.it e sfadvisor.it (2,25% dal 22/09/2026), nessuna variazione trovata al 14/12/2026"
   },
   {
    "id": "trade-republic",
@@ -631,7 +631,7 @@
    "minimo": 0,
    "garanzia": "Fondo tedesco fino a 100.000 €",
    "dettaglio": "Promo per chi apre il conto in Italia dal 12/11/2026: 4% lordo sui primi 20.000 € fino al 01/03/2027, oltre i 20.000 € e dopo quella data il tasso base (2,50%, segue la BCE). Clienti già esistenti: 2,50% su tutto il saldo. Interessi calcolati ogni giorno e accreditati ogni mese, già netti (Trade Republic trattiene il 26%). Bollo 34,20 € l'anno sopra i 5.000 € di giacenza media. Conto con IBAN italiano.",
-   "fonte": "qualebanca.com e aziendabanca.it, 07/12/2026",
+   "fonte": "qualebanca.com e aziendabanca.it/finanzadigitale.com, 14/12/2026",
    "accredito": 1,
    "tetto": 20000,
    "tassoDopo": 2.5,
@@ -653,7 +653,7 @@
    "minimo": 0,
    "garanzia": "Fondo di garanzia dei depositi fino a 100.000 €",
    "dettaglio": "Liquidità remunerata senza vincoli. Tasso variabile: il 2,6% include un bonus dell'1,10% garantito almeno fino al 17/12/2026.",
-   "fonte": "qualebanca.com, 07/12/2026",
+   "fonte": "it.scalable.capital/interessi e qualebanca.com (verificato 10/12/2026), 14/12/2026",
    "accredito": 1
   },
   {
@@ -670,12 +670,12 @@
    "uscita": "libera",
    "minimo": 1000,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "X Risparmio Libero: 3,55% lordo fino al 31/03/2028 solo per i nuovi clienti, poi previsto lo 0,50% dal 01/04/2028. Senza vincoli, interessi trimestrali capitalizzati. Primo versamento minimo 1.000 €; importo massimo indicato in 100.000 € (non riverificato).",
-   "fonte": "aidexa.it, 07/12/2026",
+   "dettaglio": "X Risparmio Libero: 3,55% lordo fino al 31/03/2028 solo per i nuovi clienti di X Risparmio Libero, poi 0,50% dal 01/04/2028. Senza vincoli, interessi trimestrali capitalizzati. Giacenza minima 1.000 €, massima 250.000 € (contando anche gli altri depositi AideXa intestati al cliente). Non serve aprire un conto corrente: basta un conto d'appoggio.",
+   "fonte": "aidexa.it e foglio informativo X Risparmio Libero n. 29 (decorrenza 03/12/2026), 14/12/2026",
    "accredito": 3,
    "promoFine": "2028-03-31",
    "tassoDopo": 0.5,
-   "tetto": 100000,
+   "tetto": 250000,
    "requisito": "nuovoCliente"
   },
   {
@@ -693,8 +693,10 @@
    "uscita": "bloccato",
    "minimo": 5000,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "Minimo 5.000 €, interessi pagati a fine vincolo.",
-   "fonte": "qualebanca.com, 07/12/2026"
+   "dettaglio": "Conto Deposito Più aperto online: 3% lordo a 6 mesi solo sulla nuova liquidità (soldi arrivati sul conto Credem nei 60 giorni prima dell'attivazione, meno le uscite sopra 5.000 €). Da 5.000 a 500.000 €. Serve un conto corrente Credem (Credem Link a canone 0 €). Interessi a fine vincolo. Svincolo anticipato possibile ma perdi gli interessi e paghi una penale dello 0,0033% del capitale per ogni giorno residuo (minimo 100 €). In filiale tassi più alti con condizioni (es. 4% a 6 mesi con accredito stipendio per i nuovi clienti, 4,25% con il 30% investito in fondi/polizze).",
+   "fonte": "qualebanca.com (conto deposito Credem, verificato 07/12/2026), 14/12/2026",
+   "requisito": "nuovaLiquidita",
+   "accredito": 6
   },
   {
    "id": "tinaba-12",
@@ -711,8 +713,9 @@
    "uscita": "bloccato",
    "minimo": 1000,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "Minimo 1.000 €. Durate da 3 a 24 mesi: il tasso indicato è quello a 12 mesi con il profilo Start. Con la Membership Premium a pagamento si arriva al 3,50% (promo per i nuovi vincoli attivati entro il 09/12/2026); con accredito dello stipendio +0,50 punti. Svincolo totale anticipato senza interessi.",
-   "fonte": "qualebanca.com, 07/12/2026"
+   "dettaglio": "Minimo 1.000 €. Tasso a 12 mesi con il profilo Start (gratuito): 3,00%. Con la Membership Premium (49,99 €/anno o 5,99 €/mese, da tenere attiva fino a scadenza) il 12 mesi rende il 3,50% di listino. Promo stipendio per i vincoli a 6 e 12 mesi aperti dal 09/12/2026 al 12/01/2027: 12 mesi 3,50% Start e 4,00% Premium (6 mesi 3,00% / 3,50%), se arrivano almeno 4 accrediti dello stipendio durante il vincolo (il primo entro il 12/03/2027) e non fai svincoli totali. Svincolo parziale da 50 € con ricalcolo degli interessi; lo svincolo totale fa perdere tutti gli interessi. Interessi a scadenza.",
+   "fonte": "qualebanca.com (Tinaba conto deposito 12 mesi, foglio informativo Banca Profilo dicembre 2026, verificato 10/12/2026), 14/12/2026",
+   "accredito": 12
   },
   {
    "id": "aidexa-12",
@@ -722,15 +725,16 @@
    "emittente": "AideXa",
    "rating": "",
    "ratingNum": 1,
-   "tasso": 3.9,
+   "tasso": 3.6,
    "durataMesi": 12,
    "aliquota": 26,
    "bollo": "titoli",
    "uscita": "bloccato",
    "minimo": 1000,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "Linea ProntoSmart, minimo 1.000 €, massimo 100.000 €. Interessi a fine vincolo, rinnovo automatico alla scadenza. Svincolabile con preavviso di 32 giorni (qui trattato come bloccato). Il sito AideXa indica 'fino al 3,6%': verifica il foglio informativo.",
-   "fonte": "qualebanca.com e classifica Biagetti (economia-italia.com 22/11/2026), 07/12/2026"
+   "dettaglio": "Linea ProntoSmart 12 mesi, da 1.000 a 250.000 €. Interessi a fine vincolo. Svincolo anche parziale con preavviso di 32 giorni perdendo gli interessi sulla somma svincolata (qui trattato come bloccato). Al rinnovo il tasso scende all'1,75%. Altre durate: 3 mesi 3,40%, 6/18/24 mesi 3,60%, 36 mesi 3,40%.",
+   "fonte": "foglio informativo ProntoSmart n. 78 (decorrenza 03/12/2026) e aidexa.it, 14/12/2026",
+   "accredito": 12
   },
   {
    "id": "bbva-24",
@@ -748,8 +752,9 @@
    "tassoSvincolo": 0,
    "minimo": 500,
    "garanzia": "Fondo spagnolo fino a 100.000 €",
-   "dettaglio": "Svincolabile in anticipo: in quel caso qui si ipotizza che perdi gli interessi maturati.",
-   "fonte": "qualebanca.com, 07/12/2026"
+   "dettaglio": "BBVA Deposito Flessibile 24 mesi. Minimo 500 € per deposito, fino a 100 depositi e 1.000.000 € in tutto. Svincolabile in tutto o in parte in qualsiasi momento senza spese, ma per 6, 12 e 24 mesi il tasso di svincolo è 0% (perdi gli interessi). Interessi pagati a scadenza insieme al capitale, nessun rinnovo automatico. Serve il conto BBVA. Altre durate: 6 mesi 2,80%, 12 mesi 3,10%, 36 mesi 3,60%, 48 mesi 3,70%, 60 mesi 3,80%.",
+   "fonte": "qualebanca.com (BBVA conto deposito 24 mesi, condizioni in vigore dal 05/11/2026), 14/12/2026",
+   "accredito": 24
   },
   {
    "id": "bbva-36",
@@ -764,11 +769,12 @@
    "aliquota": 26,
    "bollo": "titoli",
    "uscita": "svincolabile",
-   "tassoSvincolo": 0,
+   "tassoSvincolo": 0.5,
    "minimo": 500,
    "garanzia": "Fondo spagnolo fino a 100.000 €",
-   "dettaglio": "Svincolabile in anticipo: in quel caso qui si ipotizza che perdi gli interessi maturati.",
-   "fonte": "qualebanca.com, 07/12/2026"
+   "dettaglio": "BBVA Deposito Flessibile 36 mesi. Minimo 500 € per deposito. Svincolabile in tutto o in parte in qualsiasi momento senza spese: per 36, 48 e 60 mesi in caso di svincolo ricevi comunque lo 0,50% lordo. Interessi pagati a scadenza insieme al capitale, nessun rinnovo automatico. Serve il conto BBVA.",
+   "fonte": "qualebanca.com (BBVA conto deposito 24/36 mesi, condizioni in vigore dal 05/11/2026), 14/12/2026",
+   "accredito": 36
   },
   {
    "id": "etf-monetario",
@@ -778,7 +784,7 @@
    "emittente": "Swap/depositi overnight in euro",
    "rating": "",
    "ratingNum": 1.5,
-   "tasso": 2.45,
+   "tasso": 2.44,
    "ter": 0.1,
    "aliquota": 26,
    "bollo": "titoli",
@@ -788,8 +794,8 @@
    "spreadDenaroLettera": 0.02,
    "commissione": 5,
    "garanzia": "Nessuna garanzia, patrimonio separato dal gestore",
-   "dettaglio": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C, ISIN LU0290358497, TER 0,10%, 24 miliardi di patrimonio, ad accumulo. Segue il tasso €STR giorno per giorno; volatilità quasi nulla (0,2%). Piano di accumulo gratuito su Trade Republic. Plusvalenze tassate al 26% come redditi di capitale.",
-   "fonte": "€STR BCE al 03/12/2026; finanzfluss.de per i dati del fondo",
+   "dettaglio": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C, ISIN LU0290358497, TER 0,10%, 25 miliardi di patrimonio, ad accumulo. Segue il tasso €STR giorno per giorno; volatilità quasi nulla (0,2%). Piano di accumulo gratuito su Trade Republic. Plusvalenze tassate al 26% come redditi di capitale.",
+   "fonte": "€STR BCE al 10/12/2026; finanzfluss.de per i dati del fondo (11/12/2026)",
    "isin": "LU0290358497"
   },
   {
@@ -800,7 +806,7 @@
    "emittente": "Paniere di titoli di Stato euro",
    "rating": "",
    "ratingNum": 1.8,
-   "tasso": 3.25,
+   "tasso": 3.18,
    "ter": 0.1,
    "aliquota": 12.5,
    "bollo": "titoli",
@@ -811,7 +817,7 @@
    "commissione": 5,
    "garanzia": "Nessuna, ma sottostante solo titoli di Stato",
    "dettaglio": "Xtrackers Eurozone Government Bond 1-3 UCITS ETF 1C, ISIN LU0290356871, TER 0,10%, 3,8 miliardi, ad accumulo. Titoli di Stato dell'area euro con scadenza 1-3 anni: oscillazioni piccole (1,3-1,7% l'anno). Piano di accumulo gratuito su Trade Republic. Tassazione agevolata quasi tutta al 12,5%.",
-   "fonte": "stima dalla curva dei titoli di Stato euro 1-3 anni al 04/12/2026 (finanzfluss.de per i dati del fondo)",
+   "fonte": "stima dalla curva dei titoli di Stato euro 1-3 anni all'11/12/2026 (finanzfluss.de per i dati del fondo)",
    "isin": "LU0290356871"
   },
   {
@@ -835,13 +841,13 @@
    "id": "bbva-promo",
    "tipo": "libero",
    "cat": "deposito",
-   "nome": "BBVA conto remunerato (promo 4%)",
+   "nome": "BBVA conto remunerato (promo 4,25%)",
    "emittente": "BBVA",
    "rating": "",
    "ratingNum": 1.2,
-   "tasso": 4.0,
+   "tasso": 4.25,
    "promoMesi": 6,
-   "tassoDopo": 2.25,
+   "tassoDopo": 0.625,
    "tetto": 200000,
    "aliquota": 26,
    "bollo": "fisso",
@@ -849,10 +855,10 @@
    "minimo": 0,
    "requisito": "nuovoCliente",
    "accredito": 1,
-   "scadenzaOfferta": "2026-12-11",
+   "scadenzaOfferta": "2027-01-27",
    "garanzia": "Fondo spagnolo fino a 100.000 €",
-   "dettaglio": "4% lordo per 6 mesi sul saldo fino a 200.000 € (oltre 2,10%), poi tasso variabile dallo 0,65% al 2,25%: il 2,25% richiede accredito stipendio/pensione, 1.000 € di spese con carta o 15.000 € in fondi nel mese. Interessi mensili. Promo sottoscrivibile fino all'11/12/2026.",
-   "fonte": "altroconsumo.it 03/12/2026 e qualebanca.com, 07/12/2026"
+   "dettaglio": "Nuova promo per i nuovi clienti che aprono il conto entro il 27/01/2027: 4,25% lordo per i primi 6 mesi sul saldo fino a 200.000 € (da 200.000 a 1.000.000 € il 2,25%). Poi il 25% del tasso BCE sui depositi, aggiornato ogni trimestre e garantito da contratto fino al 31/12/2030, con un minimo dello 0,625% (oggi BCE al 2,50%, quindi 0,625%). Non servono accredito stipendio né saldo minimo. Interessi calcolati ogni giorno e accreditati ogni mese.",
+   "fonte": "qualebanca.com (recensione BBVA conto remunerato, verificata 11/12/2026) e tomshw.it 11/12/2026, 14/12/2026"
   },
   {
    "id": "revolut-promo",
@@ -874,7 +880,7 @@
    "accredito": 1,
    "garanzia": "Fondo lituano fino a 100.000 €",
    "dettaglio": "3,50% per 4 mesi sui primi 15.000 €, solo nuovi clienti (registrati dal 20/08/2026), anche col piano Standard gratuito; offerta senza data di fine dichiarata. Dopo la promo il 2,75% vale solo col piano Ultra: Standard e Plus 2,5% fino a 3.000 € e 1% oltre, Premium 2,5% fino a 6.000 €, Metal 2,5%. Interessi giornalieri.",
-   "fonte": "qualebanca.com, 07/12/2026"
+   "fonte": "qualebanca.com (recensione Revolut conto deposito e guida promozioni), 14/12/2026"
   },
   {
    "id": "findomestic-promo",
@@ -886,7 +892,7 @@
    "ratingNum": 1,
    "tasso": 3.0,
    "promoFine": "2026-12-30",
-   "tassoDopo": 2.0,
+   "tassoDopo": 2.5,
    "aliquota": 26,
    "bollo": "titoli",
    "uscita": "libera",
@@ -895,8 +901,9 @@
    "accredito": 6,
    "tetto": 500000,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "3% lordo sulla nuova liquidità fino al 30/12/2026 (2% base + 1% promo), per nuovi clienti e per chi aggiunge soldi rispetto al saldo del 05/10/2026; promo attivabile fino al 30/12/2026. Poi tasso indicizzato all'Euribor 6 mesi (qui ipotizzato 2%). Nessun vincolo, interessi a giugno e dicembre.",
-   "fonte": "findomestic.it e qualebanca.com, 07/12/2026"
+   "dettaglio": "3% lordo sulla nuova liquidità fino al 30/12/2026 (2% base + 1% promo), per nuovi clienti e per chi aggiunge soldi rispetto al saldo complessivo Findomestic del 05/10/2026 (per chi apre dopo il 06/10, conta il saldo alla data di apertura); promo attiva dal 06/10 al 30/12/2026. Poi tasso indicizzato all'Euribor 6 mesi: già fissato al 2,50% dal 01/01/2027 al 30/06/2027. Nessun vincolo, interessi calcolati ogni giorno e pagati a giugno e dicembre.",
+   "fonte": "findomestic.it (conto deposito), 14/12/2026",
+   "scadenzaOfferta": "2026-12-30"
   },
   {
    "id": "bancaprogetto-12",
@@ -915,7 +922,7 @@
    "accredito": 3,
    "garanzia": "FITD fino a 100.000 €",
    "dettaglio": "Linea non svincolabile: i soldi restano fermi fino a scadenza. Interessi trimestrali. 6 mesi 3,25%, 18 e 24 mesi 3,50%. Banca in amministrazione straordinaria dal 03/2025 con piano di risanamento UniCredit/FITD: depositi coperti dal FITD fino a 100.000 €.",
-   "fonte": "foglio informativo Conto Key ed. 06/2026, verificato il 07/12/2026"
+   "fonte": "foglio informativo Conto Key ed. 06/2026 (non riverificato al 14/12/2026: fonti discordanti)"
   },
   {
    "id": "tyche-12",
@@ -925,7 +932,7 @@
    "emittente": "Tyche Bank",
    "rating": "",
    "ratingNum": 1.3,
-   "tasso": 3.5,
+   "tasso": 4.0,
    "durataMesi": 12,
    "aliquota": 26,
    "bollo": "titoli",
@@ -933,8 +940,8 @@
    "minimo": 10000,
    "accredito": 3,
    "garanzia": "Fondo di garanzia dei depositi fino a 100.000 €",
-   "dettaglio": "Vincoli da 12 a 60 mesi, fino al 3,95% a 60 mesi. Minimo 10.000 €, bollo a carico della banca. Interessi trimestrali.",
-   "fonte": "classifica Biagetti (economia-italia.com), 22/11/2026"
+   "dettaglio": "ContoTe Soluzione Vincolata 12 mesi: 4,00% lordo, non svincolabile. Minimo 10.000 € (multipli di 1.000 €), massimo 1.000.000 €. Interessi trimestrali accreditati sulla giacenza libera. Bollo 0,20% a carico della banca. Altre durate: 6, 18 e 24 mesi 4,00%, 36 mesi 3,75%, 48 mesi 3,90%, 60 mesi 3,95%.",
+   "fonte": "foglio informativo ContoTe ed. 17/11/2026, 14/12/2026"
   },
   {
    "id": "ifis-12",
@@ -952,8 +959,8 @@
    "minimo": 1000,
    "accredito": 3,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "Vincolo posticipato non svincolabile, interessi trimestrali. Con interessi anticipati il tasso scende al 3,85%. Il 4% vale per i nuovi depositi vincolati a 1 anno.",
-   "fonte": "bancaifis.it (Rendimax) e classifica Biagetti, 22/11/2026"
+   "dettaglio": "Rendimax Vincolato 12 mesi non svincolabile: 4,00% con interessi trimestrali posticipati (3,85% con interessi anticipati). Minimo 1.000 €. Per aprire un vincolato serve il Rendimax Libero attivo e un conto corrente predefinito (anche di altra banca). Altre durate: 6 mesi 2,75%, 9 mesi 3,00%, 18 mesi 3,25%, 24-36 mesi 3,50%, 48-60 mesi 3,75%.",
+   "fonte": "illimity.bancaifis.it/conto-deposito-rendimax, 14/12/2026"
   },
   {
    "id": "illimity-12",
@@ -970,8 +977,48 @@
    "uscita": "bloccato",
    "minimo": 1000,
    "garanzia": "FITD fino a 100.000 €",
-   "dettaglio": "Linea non svincolabile a 12 mesi. Minimo e frequenza degli interessi da verificare sul foglio informativo.",
-   "fonte": "classifica Biagetti (economia-italia.com), 22/11/2026"
+   "dettaglio": "Linea vincolata non svincolabile a 12 mesi: 4,00% lordo per i titolari del conto corrente Conto illimity (pacchetti Smart, Plus, Classic e Premium). Minimo 1.000 € per linea. Interessi pagati a scadenza (liquidazione annuale). Con Conto Azimut Premium i tassi sono molto più bassi.",
+   "fonte": "foglio informativo Conto Deposito illimity versione 06/2026 del 08/10/2026, 14/12/2026",
+   "accredito": 12
+  },
+  {
+   "id": "bancasistema-12",
+   "tipo": "vincolato",
+   "cat": "deposito",
+   "nome": "Banca Sistema conto deposito vincolato 12 mesi",
+   "emittente": "Banca Sistema",
+   "rating": "",
+   "ratingNum": 1.2,
+   "tasso": 4.0,
+   "durataMesi": 12,
+   "aliquota": 26,
+   "bollo": "titoli",
+   "uscita": "bloccato",
+   "minimo": 1000,
+   "garanzia": "FITD fino a 100.000 €",
+   "dettaglio": "Vincolato non svincolabile a 12 mesi: 4,00% lordo. Minimo 1.000 € in multipli di 1.000 €, nessun massimo. Non serve un conto corrente Banca Sistema: basta un conto d'appoggio presso un'altra banca italiana, apertura online. La versione svincolabile (preavviso 32 giorni, perdi gli interessi sulla somma svincolata) rende il 3,80%. Dal 07/11/2026 Banca CF+ è confluita in Banca Sistema. Frequenza degli interessi a 12 mesi non chiara (cedola a scadenza o periodica secondo la durata).",
+   "fonte": "bancasistema.it e qualebanca.com (verificato 02/12/2026), 14/12/2026"
+  },
+  {
+   "id": "creditagricole-6",
+   "tipo": "vincolato",
+   "cat": "deposito",
+   "nome": "Crédit Agricole conto deposito 6 mesi (nuova liquidità)",
+   "emittente": "Crédit Agricole Italia",
+   "rating": "",
+   "ratingNum": 1,
+   "tasso": 4.0,
+   "durataMesi": 6,
+   "aliquota": 26,
+   "bollo": "titoli",
+   "uscita": "svincolabile",
+   "tassoSvincolo": 0,
+   "minimo": 5000,
+   "requisito": "nuovaLiquidita",
+   "accredito": 6,
+   "garanzia": "FITD fino a 100.000 €",
+   "dettaglio": "4% lordo a 6 mesi solo sulla nuova liquidità: soldi arrivati da altre banche sul conto Crédit Agricole nei 30 giorni prima del versamento. Per nuovi e già clienti. Minimo 5.000 €, massimo 500.000 €. Serve un conto corrente Crédit Agricole (stesso intestatario e filiale). Interessi a scadenza. Svincolo anticipato chiedendolo in filiale: il capitale torna dopo 32 giorni e perdi tutti gli interessi. Offerta valida fino a revoca (plafond 300 milioni di €).",
+   "fonte": "qualebanca.com (foglio informativo 21.009 del 05/11/2026, verificato 30/11/2026) e facile.it 26/11/2026, 14/12/2026"
   }
  ],
  "fonti": [
@@ -1162,6 +1209,90 @@
   {
    "t": "Findomestic Conto Deposito (promo)",
    "u": "https://www.findomestic.it/conto-deposito.shtml"
+  },
+  {
+   "t": "QualeBanca - BBVA conto remunerato (4,25% entro 27/01/2027)",
+   "u": "https://www.qualebanca.com/conti/recensioni/bbva-conto-remunerato"
+  },
+  {
+   "t": "Tom's Hardware - BBVA 4,25% lordo per sei mesi",
+   "u": "https://www.tomshw.it/offerte/bbva-425-lordo-per-sei-mesi-a-scaglioni-poi-tasso-legato-alla-bce"
+  },
+  {
+   "t": "QualeBanca - BBVA conto deposito 24 mesi",
+   "u": "https://www.qualebanca.com/conti/recensioni/bbva-conto-deposito-24-mesi"
+  },
+  {
+   "t": "Scalable Capital - Interessi",
+   "u": "https://it.scalable.capital/interessi"
+  },
+  {
+   "t": "QualeBanca - Scalable Capital conto deposito",
+   "u": "https://www.qualebanca.com/conti/recensioni/scalable-capital-conto-deposito"
+  },
+  {
+   "t": "Aziendabanca - Scalable porta in Italia il deposito vincolato",
+   "u": "https://www.aziendabanca.it/notizie/banche/scalable-italia-deposito-vincolato"
+  },
+  {
+   "t": "QualeBanca - Trade Republic",
+   "u": "https://www.qualebanca.com/conti/recensioni/trade-republic"
+  },
+  {
+   "t": "QualeBanca - Tinaba conto deposito 12 mesi",
+   "u": "https://www.qualebanca.com/conti/recensioni/tinaba-conto-deposito-12-mesi"
+  },
+  {
+   "t": "QualeBanca - Revolut conto deposito",
+   "u": "https://www.qualebanca.com/conti/recensioni/revolut-conto-deposito"
+  },
+  {
+   "t": "AideXa - Foglio informativo ProntoSmart (dal 03/12/2026)",
+   "u": "https://www.datocms-assets.com/50842/1772722850-xrv_foglio-informativo.pdf"
+  },
+  {
+   "t": "AideXa - Foglio informativo X Risparmio Libero (dal 03/12/2026)",
+   "u": "https://www.datocms-assets.com/50842/1772722879-xrl_foglio-informativo.pdf"
+  },
+  {
+   "t": "QualeBanca - Conto deposito Credem",
+   "u": "https://www.qualebanca.com/conti/recensioni/conto-deposito-credem"
+  },
+  {
+   "t": "QualeBanca - Conto deposito Crédit Agricole",
+   "u": "https://www.qualebanca.com/conti/recensioni/conto-deposito-credit-agricole-opinioni"
+  },
+  {
+   "t": "Tyche Bank - Foglio informativo ContoTe ed. 17/11/2026",
+   "u": "https://img.gruppomol.it/documenti/CCO/pdf/340/Foglio-informativo-ContoTe.pdf"
+  },
+  {
+   "t": "Banca Ifis - Conto Deposito Rendimax",
+   "u": "https://www.illimity.bancaifis.it/conto-deposito-rendimax/"
+  },
+  {
+   "t": "illimity - Foglio informativo Conto Deposito 08/10/2026",
+   "u": "https://a.storyblok.com/f/186519/x/4172a004bf/foglio-informativo-conto-deposito-illimity_08_10_2026.pdf"
+  },
+  {
+   "t": "Banca Sistema - Conto deposito",
+   "u": "https://www.bancasistema.it/conto-deposito"
+  },
+  {
+   "t": "QualeBanca - Banca Sistema conto deposito",
+   "u": "https://www.qualebanca.com/conti/recensioni/banca-sistema-si-conto-deposito"
+  },
+  {
+   "t": "Migliori conti deposito dicembre 2026 (metodo Biagetti)",
+   "u": "https://finanza.economia-italia.com/migliori-conti-deposito-dicembre-2026-metodo-biagetti"
+  },
+  {
+   "t": "Asta BOT 12 mesi 10 dicembre 2026",
+   "u": "https://www.soldionline.it/notizie/obbligazioni-italia/bot-annuale-it0005793499-rendimento-asta-dicembre-2026"
+  },
+  {
+   "t": "Spread BTP-Bund 11 dicembre 2026",
+   "u": "https://www.soldionline.it/notizie/obbligazioni-italia/spread-btp-bund-torna-a-101-punti-cosa-segnala-il-calo-di-fine-settimana"
   }
  ],
  "etf": [
@@ -1171,15 +1302,15 @@
    "nomeLungo": "Vanguard FTSE All-World UCITS ETF (USD) Accumulating",
    "isin": "IE00BK5BQT80",
    "ter": 0.14,
-   "patrimonio": "77 miliardi €",
-   "titoli": 3813,
+   "patrimonio": "83 miliardi €",
+   "titoli": 3568,
    "accumulo": true,
    "pac": "Trade Republic: piano di accumulo gratuito da 1 €",
-   "cosa": "Circa 3.800 aziende di tutto il mondo, paesi emergenti compresi.",
+   "cosa": "Circa 3.550 aziende di tutto il mondo, paesi emergenti compresi.",
    "storico": {
-    "r5": 10.9,
-    "r3": 20.38,
-    "vol": 12.73
+    "r5": 9.9,
+    "r3": 16.01,
+    "vol": 13.48
    },
    "mu": 6.0,
    "sigma": 15,
@@ -1197,14 +1328,14 @@
    "nomeLungo": "Vanguard LifeStrategy 60% Equity UCITS ETF (EUR) Accumulating",
    "isin": "IE00BMVB5P51",
    "ter": 0.25,
-   "patrimonio": "1,1 miliardi €",
+   "patrimonio": "1,2 miliardi €",
    "accumulo": true,
    "pac": "Trade Republic: piano di accumulo gratuito da 1 €",
    "cosa": "60% azioni di tutto il mondo e 40% obbligazioni, ribilanciato da Vanguard.",
    "storico": {
-    "r5": 5.56,
-    "r3": 13.2,
-    "vol": 8.13
+    "r5": 5.04,
+    "r3": 10.18,
+    "vol": 8.41
    },
    "mu": 4.8,
    "sigma": 9.5,
@@ -1216,14 +1347,14 @@
    "nomeLungo": "Xtrackers Eurozone Government Bond UCITS ETF 1C",
    "isin": "LU0290355717",
    "ter": 0.07,
-   "patrimonio": "3 miliardi €",
+   "patrimonio": "2,9 miliardi €",
    "accumulo": true,
    "pac": "Trade Republic: piano di accumulo gratuito da 1 €",
    "cosa": "Titoli di Stato dell'area euro di tutte le scadenze.",
    "storico": {
-    "r5": -2.69,
-    "r3": 2.25,
-    "vol": 6.29
+    "r5": -2.6,
+    "r3": 1.49,
+    "vol": 4.53
    },
    "mu": 3.3,
    "sigma": 5.5,
@@ -1241,13 +1372,13 @@
    "nomeLungo": "Xtrackers II EUR Overnight Rate Swap UCITS ETF 1C (XEON)",
    "isin": "LU0290358497",
    "ter": 0.1,
-   "patrimonio": "24 miliardi €",
+   "patrimonio": "25 miliardi €",
    "accumulo": true,
    "pac": "Trade Republic: piano di accumulo gratuito da 1 €",
    "cosa": "Segue il tasso €STR della BCE giorno per giorno: praticamente come un conto deposito.",
    "storico": {
-    "r5": 2.17,
-    "r3": 2.81,
+    "r5": 2.25,
+    "r3": 2.75,
     "vol": 0.23
    },
    "mu": 2.3,
